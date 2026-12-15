@@ -19,14 +19,14 @@
         }
     ],
     "require": {
-        "moox/core": "5.3.2",
+        "moox/core": "5.3.3",
         "stechstudio/filament-impersonate": "^5.6"
     },
     "require-dev": {
-        "moox/devtools": "5.3.2",
+        "moox/devtools": "5.3.3",
         "orchestra/testbench": "^10.0",
         "pestphp/pest": "^4.7",
-        "moox/audit": "5.3.2"
+        "moox/audit": "5.3.3"
     },
     "autoload": {
         "psr-4": {
@@ -45,7 +45,7 @@
             ]
         },
         "moox": {
-            "stability": "dev"
+            "stability": "stable"
         }
     },
     "scripts": {
